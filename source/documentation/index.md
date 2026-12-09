@@ -3,11 +3,6 @@ title: Notification of Presentation Waiver Checker Service Guide
 weight: 1
 ---
 
-# Notification of Presentation Waiver Checker Service Guide
-
-Version 1.0 issued 24 June 2024
-***
-
 This guide explains how Community System Providers (CSPs) and agents can use the Notification of Presentation (NOP) waiver checker API at inventory linked ports. It details the process of passing Economic Operators Registration and Identification (EORI) numbers to check NOP waiver validity.
 
 It is intended to help software developers, and anyone involved in integrating software that uses the API.
